@@ -78,7 +78,7 @@ main{padding:20px 0}.intro p:first-child{font-size:17px}.heading h2,.news h2{fon
 @media(max-width:800px){.intro address{width:100%}}
 .intro > .links .email{display:block;max-width:100%}.intro > .links .email strong{display:block}.intro{margin-bottom:0}
 article a.related{display:inline-block;margin-left:.35em;color:var(--accent);font-size:15px}article a.related:hover{text-decoration:underline}
-.portrait{display:block;width:174px;max-width:100%;height:auto;border-radius:8px;margin-bottom:7px}
+.portrait{display:block;width:174px;max-width:100%;height:auto;border-radius:50%;aspect-ratio:1;object-fit:cover;border:1px solid #becfd6;margin-bottom:7px}
 @media(max-width:800px){
 .intro > .links{display:grid;grid-template-columns:128px 1fr;gap:10px 20px;align-items:center}
 .portrait{grid-row:1/3;margin:0}
