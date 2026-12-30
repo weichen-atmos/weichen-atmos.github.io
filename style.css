@@ -126,3 +126,15 @@ article a.related{display:inline-block;margin-left:.35em;color:var(--accent);fon
 header .brand{display:block;flex:none;width:164px;margin-left:-8px}
 .brand img{display:block;width:100%;height:auto}
 @media(max-width:620px){header .brand{width:136px;margin-left:-6px}}
+
+.cv-entry{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+.cv-years{flex:none;white-space:nowrap;color:var(--accent);font:bold 15px/1.5 Arial,sans-serif;font-variant-numeric:tabular-nums}
+.cv-entry:not(:first-child){margin-top:30px}
+.cv-entry+p{margin-top:6px}
+@media(max-width:800px){
+ .vita .row:first-of-type{grid-template-columns:1fr;gap:0}
+}
+@media(max-width:620px){
+ .cv-entry{display:block}
+ .cv-years{display:block;margin-top:5px}
+}
